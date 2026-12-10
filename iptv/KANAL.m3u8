@@ -49,7 +49,7 @@ http://194.158.222.36:6107
 #EXTINF:-1 tvg-id="mult-tlum-ru" tvg-logo="https://toplogos.ru/images/logo-mult.png" group-title="Детские",МУЛЬТ
 https://stream8.cinerama.uz/1246/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="russkoe" tvg-logo="https://tele2.server-img.lfstrm.tv/images/channel_logos/logo_639b504071487e3f7284a0c8.png", viju TV1000 Русское
-https://stream8.cinerama.uz/1059/mono.m3u8
+https://flussonic.mkpnet.ru/tv-7510472b0133abb2/tracks-v1a1a2l1/mono.ts.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="russkoe" tvg-logo="https://tele2.server-img.lfstrm.tv/images/channel_logos/logo_639b504071487e3f7284a0c8.png", viju TV1000 Русское
 https://flussonic.mkpnet.ru/tv-7510472b0133abb2/tracks-v1a1a2l1/mono.ts.m3u8
 #EXTINF:-1 group-title="Общие" tvg-id="5kanal-ru", Пятый канал
